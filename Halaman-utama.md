@@ -1,7 +1,7 @@
 # Selamat datang di Tutorial-Minecraft-Java-Server-Crack
 
-### Wiki ini masih Comingsoon
-### Tutorial disini mencangkup 
+Wiki ini masih Comingsoon
+Tutorial disini mencangkup 
 
 1. Install Launcher PollyMC
 2. Pasang skin PollyMC
