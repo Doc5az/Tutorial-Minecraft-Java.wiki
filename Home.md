@@ -1,1 +1,8 @@
-Welcome to the Tutorial-Minecraft-Java-Server-Crack wiki!
+Selamat datang di Tutorial-Minecraft-Java-Server-Crack
+Wiki ini masih Comingsoon Tutorial disini mencangkup
+
+Install Launcher PollyMC
+Pasang skin PollyMC
+Menaikan FPS di Minecraft Java
+Join Server dengan Tailscale
+Join Server dengan Zrok.io
