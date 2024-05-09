@@ -6,7 +6,7 @@ Wiki ini masih Coming Soon
 
 Tutorial disini mencangkup
 
-1. Install Launcher PollyMC
+1. [https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/wiki/Intall-Launcher-PollyMC](Install Launcher PollyMC)
 2. Pasang skin PollyMC
 3. Menaikan FPS di Minecraft Java
 4. Join Server dengan Tailscale
