@@ -1,5 +1,5 @@
 1. Pertama register terlebih dahulu di https://account.ely.by/register <br />
-        ![1](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/Skin/1.png) <br />
+        ![1](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/Skin/1.png?v10-05-2024) <br />
 	Masukan username yang akan dipakai diserver nanti dan email yang biasa kamu pakai. <br />
 	kemudian isi passwordnya 2x sesuai yang di gambar dan centang Im not a Robot + I Agree with terms and services <br />
 2. Buka gmail yang didaftarkan tadi karena akan dapat kode untuk konfirmasi email,copy kodenya lalu kembali ke website ely.by/register <br />
