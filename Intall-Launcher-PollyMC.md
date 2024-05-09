@@ -3,6 +3,7 @@
 	Masukan username yang akan dipakai diserver nanti dan email yang biasa kamu pakai. <br />
 	kemudian isi passwordnya 2x sesuai yang di gambar dan centang Im not a Robot + I Agree with terms and services <br />
 2. Buka gmail yang didaftarkan tadi karena akan dapat kode untuk konfirmasi email,copy kodenya lalu kembali ke website ely.by/register <br />
+![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/Skin/2.png) <br />
 3. Masukan kodenya yang dicopy tadi ke kolom konfirmasi email dan klik Confirm email. <br />
 4. klik akun yang sudah terdaftar untuk login ke websitenya <br />
 5. ganti Language jadi bahasa indonesia,dan biarkan kolom Nickname kosong lalu klik Active Account <br />
