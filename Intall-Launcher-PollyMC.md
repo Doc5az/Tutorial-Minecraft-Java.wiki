@@ -8,5 +8,21 @@ Jika ragu bisa check Githubnya disini https://github.com/fn2006/PollyMC <br />
    Pastikan extractnya di folder yang kamu ingat <br />
    ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i1.png?v11-05-2024) <br />
    ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i2.png?v11-05-2024) <br />
+
+3. Kemudian buka tempat folder yang kamu extract tadi dan klik pollymc.exe <br />
    ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i3.png?v11-05-2024) <br />
 
+4. Akan muncul window baru lalu pilih bahasa yang akan kamu dipakai dilauncher mu,dan klik next <br />
+   disini saya sarankan pakai Bahasa American English saja karena Bahasa Indonesia itu Translate mentah dari google <br />
+   jadi kurang jelas bahasanya dan susah di mengerti <br />
+   ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i4.png?v11-05-2024) <br />
+
+5. Kalau sudah akan dialihkan ke window berikutnya yaitu pemilihan versi java,disini **SANGAT PENTING** jadi mohon diperhatikan <br />
+   Untuk Minecraft 1.16 - 1.20.4 di **WAJIB** kan pakai [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) <br />
+   Untuk Minecraft 1.20.5 - paling baru di **WAJIB** kn pakai [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html) <br />
+   Untuk Minecraft dibawah 1.16 bisa pakai [java 8](https://www.oracle.com/id/java/technologies/javase/javase8-archive-downloads.html) <br />
+   download javanya sesuai versi Minecraft yang akan kalian pakai! <br />
+   Jika sudah dipilih versi Javanya tinggal klik Berikutnya > atau Next > <br />
+   ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i5.png?v11-05-2024) <br />
+   **NOTE : Jika Versi Javamu tidak ada seperti digambar klik Segarkan/Refresh dan pastikan kalau javanya sudah terinstall sesuai versi Minecraft mu** <br />
+6. 
