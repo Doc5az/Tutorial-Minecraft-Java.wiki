@@ -25,4 +25,14 @@ Jika ragu bisa check Githubnya disini https://github.com/fn2006/PollyMC <br />
    Jika sudah dipilih versi Javanya tinggal klik Berikutnya > atau Next > <br />
    ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i5.png?v11-05-2024) <br />
    **NOTE : Jika Versi Javamu tidak ada seperti digambar klik Segarkan/Refresh dan pastikan kalau javanya sudah terinstall sesuai versi Minecraft mu** <br />
-6. 
+
+6. Selanjutkan akan dialihkan ke pengaturan tampilan untuk PollyMC mu <br />
+   disini saya pilih sesuai selera saya,bisa diatur sesuai dengan selera mu <br />
+   Jika sudah selesai,klik Berikutnya > atau klik Next > <br />
+   ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i6.png?v11-05-2024) <br />
+
+7. Maka tampilan akhir akan seperti gambar dibawah <br />
+   Tandanya penginstallan sudah berakhir! <br />
+   ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i7.png?v11-05-2024) <br />
+
+8. Tutorial Selanjutnya silahkan klik [Disini](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/wiki/Pasang-skin-PollyMC)
