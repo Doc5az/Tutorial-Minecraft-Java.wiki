@@ -35,4 +35,4 @@ Jika ragu bisa check Githubnya disini https://github.com/fn2006/PollyMC <br />
    Tandanya penginstallan sudah berakhir! <br />
    ![](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/blob/main/images/install/i7.png?v11-05-2024) <br />
 
-8. Tutorial Selanjutnya silahkan klik [Disini](https://github.com/Doc5az/Tutorial-Minecraft-Java-Server/wiki/Optimasi-Minecraft-Java)
+8. Tutorial Selanjutnya silahkan klik [Disini](https://github.com/Doc5az/Tutorial-Minecraft-Java/wiki/Install-dan-Optimasi-Minecraft-Java)
