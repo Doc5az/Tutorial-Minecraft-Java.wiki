@@ -1,6 +1,7 @@
 # Halaman Utama
 
-Selamat datang di Tutorial-Minecraft-Java-Server-Crack <br />
+Selamat datang di Tutorial Instalasi,Optimasi,Pasang skin untuk Minecraft Java Crack <br />
+untuk launcher PollyMC dan sejenisnya yang sama! <br />
 Wiki ini masih Coming Soon
 ***
 
