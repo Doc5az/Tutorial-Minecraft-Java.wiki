@@ -125,3 +125,5 @@ sekaligus optimasi agar Minecraftmu lancar dapat FPS 60++
 
 34. Berikut spek yang saya pakai <br />
 ![](https://github.com/Doc5az/Tutorial-Minecraft-Java/blob/main/images/optimum/33.png?v16-05-2024) <br />
+
+35. Oke tutorial ini selesai,tutorial selanjutnya yaitu pemasangan skin gratis di PollyMC bisa dicek [disini](https://github.com/Doc5az/Tutorial-Minecraft-Java/wiki/Pasang-skin-PollyMC) <br />
